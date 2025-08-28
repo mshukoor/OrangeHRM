@@ -58,16 +58,17 @@ public class PIM extends BaseCode {
         WebElement imageAddBtn= wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//*[@id=\"app\"]/div[1]/div[2]/div[2]/div/div/form/div[1]/div[1]/div/div[2]/div/button/i")));
         imageAddBtn.click();
         
+	        Robot robot = new Robot();
+
         StringSelection select= new StringSelection("C:\\Users\\mshuk\\OneDrive\\Pictures\\image.jpg");
         Toolkit.getDefaultToolkit().getSystemClipboard().setContents(select, null);
         
-        Robot robot = new Robot();
         robot.keyPress(java.awt.event.KeyEvent.VK_CONTROL);
         robot.keyPress(java.awt.event.KeyEvent.VK_V);
         
         robot.keyRelease(java.awt.event.KeyEvent.VK_CONTROL);
         robot.keyRelease(java.awt.event.KeyEvent.VK_V);
-        
+         
         robot.keyPress(java.awt.event.KeyEvent.VK_ENTER);
         robot.keyRelease(java.awt.event.KeyEvent.VK_ENTER);
         

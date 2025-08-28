@@ -19,7 +19,7 @@ public class BaseCode {
 		
 		System.setProperty("webdriver.chrome.driver","D:\\Selenium Setup files\\Drivers\\Chrome\\chromedriver-win64\\chromedriver.exe");
 		driver= new ChromeDriver();
-		driver.get("http://localhost/orangehrm/orangehrm-5.7/orangehrm-5.7/web/index.php/dashboard/index");
+		driver.get("http://localhost/orangehrm/orangehrm-5.7/web/index.php/auth/login");
 		driver.manage().window().maximize();	
 		
 	}
@@ -29,7 +29,7 @@ public class BaseCode {
         WebDriverWait wait = new WebDriverWait(driver, 10);
         
         wait.until(ExpectedConditions.visibilityOfElementLocated(By.name("username")))
-            .sendKeys("mshukoor");
+            .sendKeys("ShukoorM");
         wait.until(ExpectedConditions.visibilityOfElementLocated(By.name("password")))
             .sendKeys("Shukoor@123");
         wait.until(ExpectedConditions.elementToBeClickable(
